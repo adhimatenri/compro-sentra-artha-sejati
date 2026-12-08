@@ -2,6 +2,7 @@
 
 @theme {
     --color-brand-navy: #0C2340;
+    --color-brand-navy-light: #16365C;
     --color-brand-gold: #D98218;
     --color-brand-gold-hover: #B45309;
     --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
