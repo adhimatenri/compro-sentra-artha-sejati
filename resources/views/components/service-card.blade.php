@@ -4,9 +4,10 @@
     'image' => null,
     'href' => null,
     'ctaLabel' => 'Ajukan Penawaran',
+    'specs' => [],
 ])
 
-<div {{ $attributes->merge(['class' => 'group bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md hover:border-brand-navy/30 transition-all duration-200 flex flex-col']) }}>
+<article {{ $attributes->merge(['class' => 'group bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md hover:border-brand-navy/30 transition-all duration-200 flex flex-col']) }}>
     {{-- Top Image Area --}}
     <div class="relative h-44 bg-slate-100 overflow-hidden">
         @if ($image)
@@ -24,8 +25,8 @@
     </div>
 
     {{-- Overlapping Circular Navy Icon --}}
-    <div class="relative px-6 pt-8 pb-6 flex-grow flex flex-col text-center">
-        <div class="w-13 h-13 rounded-full bg-brand-navy text-white border-4 border-white shadow-sm flex items-center justify-center mx-auto -mt-14 mb-4 group-hover:bg-brand-gold transition-colors duration-200">
+    <div class="relative px-6 pt-8 pb-6 flex-grow flex flex-col {{ count($specs) > 0 ? 'text-left' : 'text-center' }}">
+        <div class="w-13 h-13 rounded-full bg-brand-navy text-white border-4 border-white shadow-sm flex items-center justify-center {{ count($specs) > 0 ? '' : 'mx-auto' }} -mt-14 mb-4 group-hover:bg-brand-gold transition-colors duration-200">
             @if (isset($icon))
                 {{ $icon }}
             @else
@@ -39,9 +40,28 @@
             {{ $title }}
         </h3>
 
-        <p class="text-sm text-slate-600 leading-relaxed flex-grow">
+        <p class="text-sm text-slate-600 leading-relaxed {{ count($specs) > 0 ? 'mb-4' : 'flex-grow' }}">
             {{ $description }}
         </p>
+
+        {{-- Detail Spesifikasi / Keunggulan (Opsional) --}}
+        @if (count($specs) > 0)
+            <div class="mt-auto pt-4 border-t border-slate-100">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-2.5">
+                    Cakupan &amp; Spesifikasi:
+                </p>
+                <ul class="space-y-2">
+                    @foreach ($specs as $spec)
+                        <li class="flex items-start gap-2 text-xs text-slate-600 leading-snug">
+                            <svg class="w-4 h-4 text-brand-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                            </svg>
+                            <span>{{ $spec }}</span>
+                        </li>
+                    @endforeach
+                </ul>
+            </div>
+        @endif
 
         @if ($href)
             <div class="mt-5 pt-4 border-t border-slate-100">
@@ -54,4 +74,4 @@
             </div>
         @endif
     </div>
-</div>
+</article>
