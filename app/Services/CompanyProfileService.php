@@ -327,4 +327,32 @@ final class CompanyProfileService
             ],
         ];
     }
+
+    /**
+     * Informasi kontak resmi perusahaan dan koordinat peta lokasi.
+     *
+     * @return array{
+     *     companyName: string,
+     *     address: string,
+     *     operationalHours: string,
+     *     email: string,
+     *     phone: string,
+     *     whatsappNumber: string,
+     *     whatsappMessage: string,
+     *     mapEmbedUrl: string
+     * }
+     */
+    public function getContactInfo(): array
+    {
+        return [
+            'companyName' => 'CV Sentra Artha Sejati',
+            'address' => 'Kawasan Bisnis & Perkantoran Jabodetabek, Bogor, Jawa Barat, Indonesia',
+            'operationalHours' => 'Senin – Jumat: 08.00 – 17.00 WIB (Sabtu, Minggu & Hari Libur Nasional Tutup)',
+            'email' => 'info@sentraarthasejati.co.id',
+            'phone' => '+62 812-0000-2026',
+            'whatsappNumber' => '6281200002026',
+            'whatsappMessage' => 'Halo CV Sentra Artha Sejati, saya ingin mengajukan permintaan penawaran (RFQ) untuk kebutuhan pengadaan perusahaan kami.',
+            'mapEmbedUrl' => 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253840.4878845067!2d106.68942995!3d-6.229728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x5371bf0fdad786a2!2sJakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid',
+        ];
+    }
 }

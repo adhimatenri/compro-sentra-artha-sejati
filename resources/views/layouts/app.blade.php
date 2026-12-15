@@ -30,8 +30,7 @@
     {{-- Alpine.js untuk Interaksi Menu Mobile --}}
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 </head>
-<body class="bg-white text-slate-800 font-sans antialiased flex flex-col min-h-screen selection:bg-brand-gold selection:text-white">
-
+<body class="bg-white text-slate-800 font-sans antialiased flex flex-col min-h-screen overflow-x-hidden selection:bg-brand-gold selection:text-white">
     {{-- Global Sticky Navbar --}}
     <x-navbar />
 
