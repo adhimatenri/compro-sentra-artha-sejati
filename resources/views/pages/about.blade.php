@@ -197,7 +197,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <x-section-header
                 eyebrow="Kepatuhan & Administrasi B2B"
-                title="Legalitas &amp; Kesiapan Registrasi Vendor"
+                title="Legalitas & Kesiapan Registrasi Vendor"
                 subtitle="Kami melengkapi seluruh persyaratan legalitas badan usaha untuk memudahkan proses verifikasi vendor (Approved Vendor List) di perusahaan Anda."
             />
 
