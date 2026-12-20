@@ -46,7 +46,7 @@
                                     </svg>
                                 </div>
                                 <div>
-                                    <p class="font-bold text-brand-navy">Email Resmi (RFQ &amp; Vendor)</p>
+                                    <p class="font-bold text-brand-navy">Email Resmi (RFQ & Vendor)</p>
                                     <a href="mailto:{{ $contact['email'] }}" class="text-brand-gold font-semibold hover:underline mt-0.5 inline-block break-all">
                                         {{ $contact['email'] }}
                                     </a>
@@ -63,19 +63,6 @@
                                 <div>
                                     <p class="font-bold text-brand-navy">Telepon &amp; WhatsApp Business</p>
                                     <p class="text-slate-600 mt-0.5">{{ $contact['phone'] }}</p>
-                                </div>
-                            </li>
-
-                            {{-- Jam Operasional --}}
-                            <li class="flex items-start gap-3.5">
-                                <div class="w-10 h-10 rounded-lg bg-brand-navy text-white flex items-center justify-center shrink-0">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
-                                    </svg>
-                                </div>
-                                <div>
-                                    <p class="font-bold text-brand-navy">Jam Operasional</p>
-                                    <p class="text-slate-600 mt-0.5 leading-relaxed">{{ $contact['operationalHours'] }}</p>
                                 </div>
                             </li>
                         </ul>

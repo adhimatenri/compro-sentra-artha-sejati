@@ -20,8 +20,8 @@
                     </div>
 
                     <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy tracking-tight leading-[1.12] uppercase">
-                        Solusi Pengadaan Barang &amp; Jasa
-                        <span class="block text-brand-gold mt-1">Tepat Waktu &amp; Transparan</span>
+                        Solusi Pengadaan Barang & Jasa
+                        <span class="block text-brand-gold mt-1">Tepat Waktu & Transparan</span>
                     </h1>
 
                     <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
@@ -73,7 +73,7 @@
                                 </svg>
                             </div>
                             <div>
-                                <p class="text-xs font-extrabold text-brand-navy uppercase">Terdaftar Resmi &amp; Siap AVL</p>
+                                <p class="text-xs font-extrabold text-brand-navy uppercase">Terdaftar Resmi & Siap AVL</p>
                                 <p class="text-[11px] text-slate-600">Dokumen legalitas lengkap untuk administrasi vendor B2B</p>
                             </div>
                         </div>
@@ -91,7 +91,7 @@
                     </div>
                     <div>
                         <p class="text-sm font-extrabold text-brand-navy">Legalitas Terverifikasi</p>
-                        <p class="text-xs text-slate-500">Akta, NIB &amp; NPWP Resmi</p>
+                        <p class="text-xs text-slate-500">Akta, NIB, NPWP Resmi</p>
                     </div>
                 </div>
 
@@ -215,7 +215,7 @@
                                     Jangkauan Distribusi
                                 </p>
                                 <h3 class="text-lg font-extrabold text-brand-navy mt-1 leading-snug">
-                                    Jabodetabek &amp; Nasional
+                                    Jabodetabek & Nasional
                                 </h3>
                                 <ul class="mt-4 space-y-2">
                                     @foreach ($serviceAreas as $area)
@@ -270,7 +270,7 @@
                 <div class="space-y-1">
                     <p class="text-3xl sm:text-4xl font-extrabold text-brand-gold">&lt; 24 Jam</p>
                     <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">Respons Penawaran</p>
-                    <p class="text-xs text-slate-300">Estimasi harga cepat &amp; transparan</p>
+                    <p class="text-xs text-slate-300">Estimasi harga cepat & transparan</p>
                 </div>
 
                 <div class="space-y-1">
