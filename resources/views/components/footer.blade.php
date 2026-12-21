@@ -4,19 +4,10 @@
 
             {{-- Kolom 1: Identitas Perusahaan --}}
             <div class="space-y-4">
-                <div class="flex items-center gap-3">
-                    <div class="w-9 h-9 rounded-lg bg-brand-navy flex items-center justify-center text-white font-extrabold text-base">
-                        SA
-                    </div>
-                    <div>
-                        <p class="text-brand-navy font-extrabold text-base leading-tight uppercase">
-                            CV Sentra Artha Sejati
-                        </p>
-                        <p class="text-[11px] font-medium text-slate-500 uppercase tracking-wider">
-                            Est. 2026
-                        </p>
-                    </div>
-                </div>
+                    <p class="text-brand-navy font-extrabold text-base leading-tight uppercase">
+                        CV Sentra Artha Sejati
+                    </p>
+                </a>
                 <p class="text-sm leading-relaxed text-slate-600">
                     Mitra pengadaan barang dan jasa (<span class="italic">general supplier</span>) B2B yang mengutamakan ketepatan spesifikasi, kepatuhan legalitas, dan efisiensi rantai pasok perusahaan Anda.
                 </p>

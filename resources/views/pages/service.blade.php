@@ -99,7 +99,7 @@
                         Kebutuhan Spesifikasi Khusus?
                     </span>
                     <h2 class="text-2xl sm:text-3xl font-extrabold text-white">
-                        Kirimkan Daftar Kebutuhan (BoQ / RFQ) Anda
+                        Kirimkan Daftar Kebutuhan Anda
                     </h2>
                     <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
                         Belum menemukan kategori barang atau jasa spesifik di atas? Tim sourcing kami siap membantu mencarikan produk sesuai spesifikasi teknis perusahaan Anda.
