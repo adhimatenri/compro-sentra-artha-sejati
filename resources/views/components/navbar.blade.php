@@ -4,18 +4,20 @@
 
             {{-- Brand Logo --}}
             <a href="{{ url('/') }}" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 rounded-lg bg-brand-navy flex items-center justify-center text-white font-extrabold text-lg tracking-tight group-hover:bg-brand-navy-light transition">
-                    SA
-                </div>
+                <img 
+                    src="{{ asset('images/logo_compro.png') }}" 
+                    alt="Logo CV Sentra Artha Sejati" 
+                    class="h-10 w-auto object-contain"
+                />
                 <div class="flex flex-col">
                     <span class="text-brand-navy font-extrabold text-base sm:text-lg leading-tight tracking-tight uppercase">
                         Sentra Artha Sejati
                     </span>
                     <span class="text-[11px] font-medium text-slate-500 tracking-wider uppercase">
-                        Procurement &amp; General Supply
-                    </span>
-                </div>
-            </a>
+                        Procurement & General Supply
+        </span>
+    </div>
+</a>
 
             {{-- Desktop Navigation --}}
             <nav class="hidden md:flex items-center space-x-8" aria-label="Navigasi Utama">

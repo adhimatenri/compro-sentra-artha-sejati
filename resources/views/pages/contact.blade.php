@@ -252,33 +252,67 @@
         </div>
     </section>
 
-    {{-- 2. INTEGRASI EMBED PETA LOKASI (GOOGLE MAPS) --}}
+    {{-- 2. ALUR PROSES PENGAJUAN PENAWARAN (RFQ) --}}
     <section class="pb-16 lg:pb-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-xs bg-slate-100">
-                <div class="px-6 py-4 bg-slate-50 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                    <div>
-                        <h2 class="text-sm font-extrabold text-brand-navy uppercase tracking-wider">
-                            Lokasi Operasional Perusahaan
-                        </h2>
-                        <p class="text-xs text-slate-500 mt-0.5">
-                            {{ $contact['address'] }}
-                        </p>
-                    </div>
-                    <span class="text-xs font-semibold text-brand-gold">
-                        Kunjungan Kantor Berdasarkan Janji Temu
+            <div class="rounded-2xl bg-slate-50 border border-slate-200 p-7 sm:p-10">
+                <div class="max-w-2xl mb-8">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-gold">
+                        Tahapan Kerja Sama
                     </span>
+                    <h2 class="text-2xl font-extrabold text-brand-navy mt-1">
+                        Proses Permintaan Penawaran (RFQ)
+                    </h2>
+                    <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                        Kami memastikan setiap permintaan pengadaan ditangani secara terstruktur, transparan, dan tepat waktu.
+                    </p>
                 </div>
 
-                <div class="w-full h-80 sm:h-96">
-                    <iframe
-                        src="{{ $contact['mapEmbedUrl'] }}"
-                        title="Peta Lokasi CV Sentra Artha Sejati"
-                        class="w-full h-full border-0"
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"
-                        allowfullscreen>
-                    </iframe>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    {{-- Langkah 1 --}}
+                    <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-xs space-y-3">
+                        <div class="flex items-center gap-3">
+                            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brand-navy text-white text-sm font-extrabold shrink-0">
+                                01
+                            </span>
+                            <h3 class="text-base font-bold text-brand-navy leading-snug">
+                                Kirim Rincian Kebutuhan
+                            </h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Isi formulir di atas atau hubungi WhatsApp B2B dengan daftar barang/jasa, spesifikasi, serta jumlah yang dibutuhkan.
+                        </p>
+                    </div>
+
+                    {{-- Langkah 2 --}}
+                    <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-xs space-y-3">
+                        <div class="flex items-center gap-3">
+                            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brand-navy text-white text-sm font-extrabold shrink-0">
+                                02
+                            </span>
+                            <h3 class="text-base font-bold text-brand-navy leading-snug">
+                                Penawaran Resmi (&lt; 24 Jam)
+                            </h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Tim kami menyiapkan surat penawaran harga resmi beserta estimasi ketersediaan stok dan jadwal pengiriman (SLA).
+                        </p>
+                    </div>
+
+                    {{-- Langkah 3 --}}
+                    <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-xs space-y-3">
+                        <div class="flex items-center gap-3">
+                            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brand-navy text-white text-sm font-extrabold shrink-0">
+                                03
+                            </span>
+                            <h3 class="text-base font-bold text-brand-navy leading-snug">
+                                PO &amp; Pengiriman Terjadwal
+                            </h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Setelah Purchase Order (PO) disetujui, pengadaan diproses dan dikirimkan lengkap dengan dokumen administrasi.
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
